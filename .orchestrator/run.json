@@ -1,0 +1,7 @@
+{
+  "issue": 1,
+  "repo": "hata1234/clawkb-openclaw",
+  "branch": "agent/issue-1-orchestrator-smoke-test",
+  "task": "T1.5 orchestrator smoke test",
+  "mode": "manual-smoke-test"
+}
