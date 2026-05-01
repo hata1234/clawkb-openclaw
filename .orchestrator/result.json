@@ -1,0 +1,18 @@
+{
+  "status": "ready_for_pr",
+  "summary": "Created a docs-only smoke-test file for the Agent Project Orchestrator T1.5 flow.",
+  "changedFiles": [
+    "docs/orchestrator-smoke-test.md"
+  ],
+  "verification": [
+    {
+      "command": "git status --short",
+      "status": "passed"
+    },
+    {
+      "command": "git diff --stat",
+      "status": "passed"
+    }
+  ],
+  "blockers": []
+}
